@@ -8,6 +8,7 @@ The widgets sdk allows customizing its colors, icons and text appearance. Most o
 * Colors, icons and the app's font family are customizable during build time and runtime.
 * Text appearances can be changed during build time.
 You can also not override anything in which case the colors and textappearance will stay in their default appearance.
+
 [[images/concepts_default_design.png]]
 
 
