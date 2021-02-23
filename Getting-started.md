@@ -13,7 +13,7 @@ Make sure you have the following information from the Glia hub:
 ## Additional requirements
 * You will also need to provide a **context url**, which will provide the operator with some context regarding the context of what url you are accessing the engagement from (Usually your application's main site id, i.e. www.glia.com)
 * Your company name. Used to specify what company the user is trying to reach in the UI. As seen here:
-TODO Add picture.
+[[images/getting_started_connecting.png]]
 
 # Android integration
 ## Add Glia Widgets as a gradle dependency
