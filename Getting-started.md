@@ -1,0 +1,51 @@
+# Getting started
+## Credentials
+Before we move on to the actual integration make sure you have the following credentials:
+* **Api token**
+* **App token**
+* **Site id**
+
+## Glia hub setup
+Make sure you have the following information from the Glia hub:
+* The **region** in which your app will be located.
+* The sdk will require using queues, where 1 or more operators can accept engagements with customers. You will require a **queue id** in order for the app to understand in which queue you will be located.
+
+## Additional requirements
+* You will also need to provide a **context url**, which will provide the operator with some context regarding the context of what url you are accessing the engagement from (Usually your application's main site id, i.e. www.glia.com)
+* Your company name. Used to specify what company the user is trying to reach in the UI. As seen here:
+TODO Add picture.
+
+# Android integration
+## Add Glia Widgets as a gradle dependency
+Coming soon...
+
+## Application
+Firstly you must initialize the GliaWidgets class.
+The api token, app token, site id and region will need to be added into your app's Application class like so:
+`public class Application extends android.app.Application {`
+
+    `@Override`
+    `public void onCreate() {`
+        `super.onCreate();`
+        `GliaWidgets.onAppCreate(this);`
+        
+        `GliaWidgetsConfig gliaConfig = new GliaWidgetsConfig.Builder()`
+                `.setApiToken("apiToken")`
+                `.setAppToken("appToken")`
+                `.setSiteId("siteId")`
+                `.setRegion("region")`
+                `.setContext(getApplicationContext())`
+                `.build();`
+
+        `GliaWidgets.init(gliaConfig);`
+    `}`
+`}`
+
+## Launching the chat 
+After that you can launch the chat by starting the ChatActivity via an intent.
+`Intent intent = new Intent(requireContext(), ChatActivity.class);`
+`intent.putExtra(GliaWidgets.COMPANY_NAME, "My awesome company");`
+`intent.putExtra(GliaWidgets.QUEUE_ID, "queue_id";`
+`intent.putExtra(GliaWidgets.CONTEXT_URL, "www.google.com");`
+`startActivity(intent);`
+You should now see the chat, which will automatically try to connect to the Glia hub, where and operator can accept an incoming engagement request from you. 
