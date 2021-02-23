@@ -7,7 +7,7 @@ The widgets sdk provides a convenient entry point to using the core Glia sdk wit
 The widgets sdk allows customizing its colors, icons and text appearance. Most of which are customizable both during runtime build time. 
 * Colors, icons and the app's font family are customizable during build time and runtime.
 * Text appearances can be changed during build time.
-You can also not override anything in which case the colors and textappearance will stay in their default appearance.
+You can also not override anything in which case the colors and text appearance will stay in their default appearance.
 
 [[images/concepts_default_design.png]]
 
