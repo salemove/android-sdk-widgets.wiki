@@ -23,7 +23,7 @@ Coming soon...
 ## Application
 Firstly you must initialize the GliaWidgets class.
 The api token, app token, site id and region will need to be added into your app's Application class like so:
-`public class Application extends android.app.Application {
+` public class Application extends android.app.Application {
 
     @Override
     public void onCreate() {
@@ -40,15 +40,17 @@ The api token, app token, site id and region will need to be added into your app
 
         GliaWidgets.init(gliaConfig);
     }
-}`
+} `
 
 ## Launching the chat 
 After that you can launch the chat by starting the ChatActivity via an intent.
 
-`Intent intent = new Intent(requireContext(), ChatActivity.class);
-        intent.putExtra(GliaWidgets.COMPANY_NAME, "My awesome company");
-        intent.putExtra(GliaWidgets.QUEUE_ID,"queue_id";
-        intent.putExtra(GliaWidgets.CONTEXT_URL, "www.google.com");
-        startActivity(intent);`
+` 
+    Intent intent = new Intent(requireContext(), ChatActivity.class);
+    intent.putExtra(GliaWidgets.COMPANY_NAME, "My awesome company");
+    intent.putExtra(GliaWidgets.QUEUE_ID, "queue_id";
+    intent.putExtra(GliaWidgets.CONTEXT_URL, "www.google.com");
+    startActivity(intent);
+`
 
 You should now see the chat, which will automatically try to connect to the Glia hub, where and operator can accept an incoming engagement request from you. 
