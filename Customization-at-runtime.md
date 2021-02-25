@@ -93,4 +93,5 @@ So for the above explanations your code should look like this:
 `startActivity(intent);`
 
 And produce a result that looks like this:
+
 [[images/customization_runtime.png]]
