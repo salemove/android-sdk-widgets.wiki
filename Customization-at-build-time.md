@@ -2,6 +2,7 @@
 Reminder! Everything is optional and the sdk works without doing any customization at all, only do the next steps if you would like custom appearance for your chat views.
 ## Setting things up
 The widgets sdk allows the user to change most of its values in the application main theme. For example if your application's theme looks something like this:
+
 `<resources>`\
     `<style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">`\
         `<item name="colorPrimary">@color/color_primary</item>`\
@@ -22,11 +23,12 @@ Next, in your application theme reference that style by using the `gliaChatStyle
         `<item name="colorSecondary">@color/color_blue</item>`\
         **`<item name="gliaChatStyle">@style/Theme.GliaAndroidSdkWidgetsExample.Chat</item>`**\
     `</style>`\
-`</resources>`\
+`</resources>`
 
 Now the widgets sdk knows to look to the style you referenced for any customizations you might want.
 
-Create 1 more style which will be the style which holds all customizations you require. This style will need to inherit from `"ThemeOverlay.Glia.Chat"`.Example:
+Create 1 more style which will be the style which holds all customizations you require. This style will need to inherit from `"ThemeOverlay.Glia.Chat"`.\
+Example:
 
 `<style name="ThemeOVerlay.GliaAndroidSDKWidgetsExample.Chat" parent="ThemeOverlay.Glia.Chat">`\
 `</style>`
@@ -34,7 +36,7 @@ Create 1 more style which will be the style which holds all customizations you r
 Create a `materialThemeOverlay` item in the `gliaChatStyle` referenced style, which will hold all the customizations. Like so:\
 `<style name="Theme.GliaAndroidSdkWidgetsExample.Chat" parent="Application.Glia.Chat">`\
     **`<item name="materialThemeOverlay">@style/ThemeOVerlay.GliaAndroidSDKWidgetsExample.Chat</item>`**\
-`</style>``
+`</style>`
 
 Great! You are now all set up to start adding customization items into the `materialThemeOverlay` referenced style.
 
