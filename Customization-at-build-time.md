@@ -1,12 +1,12 @@
 # Customization at build time
 ## Setting things up
 The widgets sdk allows the user to change most of its values in the application main theme. For example if your application's theme looks something like this:
-`<?xml version="1.0" encoding="utf-8"?>\
-<resources>\
-    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">\
-        <item name="colorPrimary">@color/color_primary</item>\
-        <item name="colorSecondary">@color/color_blue</item>\
-    </style>\
+`<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorSecondary">@color/color_blue</item>
+    </style>
 </resources>`
 
 Then if you would like to customize the look of the chat views you will need to create a new style which inherits from  `"Application.Glia.Chat"`.
