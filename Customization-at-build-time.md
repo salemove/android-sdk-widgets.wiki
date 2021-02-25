@@ -41,7 +41,8 @@ Great! You are now all set up to start adding customization items into the mater
 
 ## Customization example
 By default the chat view will look like this:
-[[images/cusomization_chat_default.png]]
+
+[[images/customization_chat_default.png]]
 
 Let's start with a simple example to show some options available through the sdk. We will change the `gliaPrimaryBrandColor` and `gliaIconAppBarBack` `attr` values. So the `materialThemeOverlay` referenced style would look something like this:
 
@@ -56,13 +57,13 @@ If you have done everything correctly to this point the chat should look somethi
 
 ## All available attributes
 ### Colors
-`gliaBrandPrimaryColor`
-`gliaBaseDarkColor`
-`gliaBaseLightColor`
-`gliaBaseNormalColor`
-`gliaBaseShadeColor`
-`gliaSystemAgentBubbleColor`
-`gliaSystemNegativeColor`
+`gliaBrandPrimaryColor`\
+`gliaBaseDarkColor`\
+`gliaBaseLightColor`\
+`gliaBaseNormalColor`\
+`gliaBaseShadeColor`\
+`gliaSystemAgentBubbleColor`\
+`gliaSystemNegativeColor`\
 ### Icons
 `gliaIconAppBarBack`
 `gliaIconLeaveQueue`
