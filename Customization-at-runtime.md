@@ -11,7 +11,7 @@ If all the setup has been completed succesfully (available in the Getting Starte
 This would start a ChatActivity which will either appear with default appearance or have the style values you provided during build time with `attrs`. 
 
 ## Creating a UiTheme
-In order to add any values to the sdk during runtime you need to create a `UiTheme.Builder.class`. The class allows overriding a lot of the available properties. Example:
+In order to add any values to the sdk during runtime you need to create a `UiTheme.UiThemeBuilder.class`. The class allows overriding a lot of the available properties. Example:
 
 `UiTheme.UiThemeBuilder builder = new UiTheme.UiThemeBuilder();`\
 `builder.setBaseLightColor(R.color.color_grey);`\
@@ -91,3 +91,6 @@ So for the above explanations your code should look like this:
 `intent.putExtra(GliaWidgets.CONTEXT_URL, "www.google.com");`\
 `intent.putExtra(GliaWidgets.UI_THEME, uiTheme);`\
 `startActivity(intent);`
+
+And produce a result that looks like this:
+[[images/customization_runtime.png]]
