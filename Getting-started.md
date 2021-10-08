@@ -17,8 +17,13 @@ Make sure you have the following information from the Glia hub:
 [[images/getting_started_connecting.png]]
 
 # Android integration
-## Add Glia Widgets as a gradle dependency
-Coming soon...
+## How to import?
+Widgets-SDK is accessible via maven
+
+You can see all the available versions [here](https://repo1.maven.org/maven2/com/glia/android-widgets/)
+Example on how to import widgets-sdk version 1.6.6 into your project [here](https://search.maven.org/artifact/com.glia/android-widgets/1.6.6/aar)
+
+All information can be found under 
 
 ## Application
 Firstly you must initialize the GliaWidgets class.
@@ -40,6 +45,12 @@ The api token, app token, site id and region will need to be added into your app
 
         GliaWidgets.init(gliaConfig);
     }
+`
+
+Next you need to add this line:
+`<style name="Application.Glia.Activity.Style" parent="Theme.MaterialComponents.DayNight.NoActionBar" />`
+to Your **themes.xml** file (or where Your Application theme is located) 
+- as Widgets library needs to access some variables from Your Application theme to function properly!
 
 ## Launching the chat 
 After that you can launch the chat by starting the ChatActivity via an intent.
