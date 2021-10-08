@@ -3,7 +3,7 @@ Reminder! Everything is optional and the sdk works without doing any customizati
 ## Setting things up
 The widgets sdk Activities are limited to use `Theme.MaterialComponents.DayNight.NoActionBar` as main theme so there will be some steps required in order to get everything to work.
 
-Then if you would like to customise the look of the chat views you will need to create a new style which inherits from `"Application.Glia.Chat"`.
+If you would like to customise the look of the chat views on build time you will need to create a new style which inherits from `"Application.Glia.Chat"`.
 
 `<style name="Theme.GliaAndroidSdkWidgetsExample.Chat" parent="Application.Glia.Chat">`\
 `</style>`
