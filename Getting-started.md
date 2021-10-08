@@ -45,7 +45,6 @@ The api token, app token, site id and region will need to be added into your app
 
         GliaWidgets.init(gliaConfig);
     }
-`
 
 Next you need to add this line:
 `<style name="Application.Glia.Activity.Style" parent="Theme.MaterialComponents.DayNight.NoActionBar" />`
