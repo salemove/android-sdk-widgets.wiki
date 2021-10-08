@@ -46,10 +46,9 @@ The api token, app token, site id and region will need to be added into your app
         GliaWidgets.init(gliaConfig);
     }
 
-Next you need to add this line:
-`<style name="Application.Glia.Activity.Style" parent="Theme.MaterialComponents.DayNight.NoActionBar" />`
-to Your **themes.xml** file (or where Your Application theme is located) 
-- as Widgets library needs to access some variables from Your Application theme to function properly!
+Next you need to add this line:\
+`<style name="Application.Glia.Activity.Style" parent="Theme.MaterialComponents.DayNight.NoActionBar" />`\
+to Your **themes.xml** file (or where Your Application theme is located) as Widgets library needs to access some variables from Your Application theme to function properly!
 
 ## Launching the chat 
 After that you can launch the chat by starting the ChatActivity via an intent.
